@@ -15,7 +15,7 @@ impls, 895 Iterator impls, 269 Display impls, 226 Default impls.
 
 ### Source:
 
-[library/core/src/iter/traits/iterator.rs#L76](https://github.com/rust-lang/rust/blob/f53b654a8882fd5fc036c4ca7a4ff41ce32497a6/library/core/src/iter/traits/iterator.rs#L76)
+[library/core/src/iter/traits/iterator.rs#L42](https://github.com/rust-lang/rust/blob/f53b654a8882fd5fc036c4ca7a4ff41ce32497a6/library/core/src/iter/traits/iterator.rs#L42)
 
 ```rust
 // library/core/src/iter/traits/iterator.rs
@@ -422,7 +422,7 @@ let first_10: Vec<u64> = Fibonacci { a: 0, b: 1 }.take(10).collect();
 
 ### Source:
 
-[library/core/src/ops/deref.rs#L60](https://github.com/rust-lang/rust/blob/f53b654a8882fd5fc036c4ca7a4ff41ce32497a6/library/core/src/ops/deref.rs#L60)
+[library/core/src/ops/deref.rs#L139](https://github.com/rust-lang/rust/blob/f53b654a8882fd5fc036c4ca7a4ff41ce32497a6/library/core/src/ops/deref.rs#L139)
 
 ```rust
 pub trait Deref {

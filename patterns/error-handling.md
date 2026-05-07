@@ -266,12 +266,12 @@ impl std::error::Error for ConnectError {
 // library/core/src/convert/mod.rs:557
 impl From<io::Error> for CliError {
     fn from(error: io::Error) -> Self {
-        CliError::Io(error)
+        CliError::IoError(error)
     }
 }
 impl From<num::ParseIntError> for CliError {
     fn from(error: num::ParseIntError) -> Self {
-        CliError::Parse(error)
+        CliError::ParseError(error)
     }
 }
 ```
