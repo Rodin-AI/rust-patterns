@@ -14,6 +14,7 @@ These are derived from what the [Rust standard library](https://github.com/rust-
 
 - `patterns/` — what to do (error handling, ownership, traits, concurrency, unsafe, macros, etc.)
 - `smells/` — what NOT to do (anti-patterns, common mistakes)
+- `sources/` — reference material from specific projects. Study for ideas, don't copy blindly.
 
 ## How to use
 
@@ -53,6 +54,8 @@ Give your agent these instructions depending on the task:
 **Pattern** = prescriptive. "When you face X, do Y." Language-scoped. Follow these.
 
 **Convention** = descriptive. "Project Z does it this way." Context-specific. Study for ideas — applying another project's conventions to yours without understanding their constraints causes harm.
+
+The `sources/` directory is convention material absorbed from specific projects. The `patterns/` directory is what you actually follow.
 
 ## Source
 
