@@ -59,5 +59,5 @@ The `sources/` directory is convention material absorbed from specific projects.
 
 ## Related Repos
 
-- [rodin/go-patterns](https://gitea.weiker.me/rodin/go-patterns) — Go patterns from stdlib
-- [rodin/elixir-patterns](https://gitea.weiker.me/rodin/elixir-patterns) — Elixir patterns from stdlib
+- [Rodin-AI/go-patterns](https://github.com/Rodin-AI/go-patterns) — Go patterns from stdlib
+- [Rodin-AI/elixir-patterns](https://github.com/Rodin-AI/elixir-patterns) — Elixir patterns from stdlib
